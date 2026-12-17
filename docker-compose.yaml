@@ -1,0 +1,42 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: strapi-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: strapi
+      POSTGRES_USER: strapi
+      POSTGRES_PASSWORD: strapi
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  strapi:
+    image: node:24
+    container_name: strapi
+    restart: unless-stopped
+    working_dir: /app
+    volumes:
+      - ./app:/app
+      - strapi_node_modules:/app/node_modules
+    ports:
+      - "1337:1337"
+    environment:
+      NODE_ENV: development
+      DATABASE_CLIENT: postgres
+      DATABASE_HOST: postgres
+      DATABASE_PORT: 5432
+      DATABASE_NAME: strapi
+      DATABASE_USERNAME: strapi
+      DATABASE_PASSWORD: strapi
+      DATABASE_SSL: "false"
+      GRAPHHOPPER_URL: ${GRAPHHOPPER_URL:-http://graphhopper:8989}
+      GRAPHHOPPER_TIMEOUT_MS: ${GRAPHHOPPER_TIMEOUT_MS:-10000}
+    depends_on:
+      - postgres
+    command: sh -c "if [ ! -d node_modules/@strapi/strapi ]; then npm install; fi; npm run develop"
+
+volumes:
+  postgres_data:
+  strapi_node_modules:

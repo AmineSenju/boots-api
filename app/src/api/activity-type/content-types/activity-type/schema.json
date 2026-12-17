@@ -1,0 +1,63 @@
+{
+  "kind": "collectionType",
+  "collectionName": "activity_types",
+  "info": {
+    "singularName": "activity-type",
+    "pluralName": "activity-types",
+    "displayName": "Type d'activité"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "maxLength": 100,
+      "column": {
+        "type": "string",
+        "args": [
+          100
+        ]
+      },
+      "required": true
+    },
+    "icon": {
+      "type": "string",
+      "maxLength": 100,
+      "column": {
+        "type": "string",
+        "args": [
+          100
+        ]
+      }
+    },
+    "color": {
+      "type": "string",
+      "maxLength": 50,
+      "column": {
+        "type": "string",
+        "args": [
+          50
+        ]
+      }
+    },
+    "graphhopper_profile": {
+      "type": "string",
+      "maxLength": 100,
+      "default": "terrestrial",
+      "required": true
+    },
+    "itineraries": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::itinerary.itinerary",
+      "mappedBy": "activity_type"
+    },
+    "routing_profile": {
+      "type": "string",
+      "maxLength": 100,
+      "default": "terrestrial"
+    }
+  }
+}

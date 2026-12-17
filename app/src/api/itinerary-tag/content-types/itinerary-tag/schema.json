@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "itinerary_tags",
+  "info": {
+    "singularName": "itinerary-tag",
+    "pluralName": "itinerary-tags",
+    "displayName": "Itinéraire-tag"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "itinerary": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::itinerary.itinerary",
+      "required": true,
+      "inversedBy": "itinerary_tags"
+    },
+    "tag": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::tag.tag",
+      "inversedBy": "itinerary_tags",
+      "required": true
+    }
+  }
+}

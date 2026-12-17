@@ -1,0 +1,307 @@
+{
+  "info": {
+    "name": "Strapi Itineraries API",
+    "description": "Collection frontend pour l'API d'itinéraires Strapi. Les scripts enregistrent automatiquement les tokens et documentId créés.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      { "key": "token", "value": "{{accessToken}}", "type": "string" }
+    ]
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://25.8.96.119:1337" },
+    { "key": "username", "value": "frontend-test" },
+    { "key": "email", "value": "frontend-test@example.com" },
+    { "key": "password", "value": "Change-me-123!" },
+    { "key": "accessToken", "value": "" },
+    { "key": "refreshToken", "value": "" },
+    { "key": "activityTypeId", "value": "" },
+    { "key": "itineraryId", "value": "" },
+    { "key": "waypointId", "value": "" },
+    { "key": "commentId", "value": "" },
+    { "key": "favoriteId", "value": "" },
+    { "key": "tagId", "value": "" },
+    { "key": "itineraryTagId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "item": [
+        {
+          "name": "API health",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/_health"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Register",
+          "event": [{
+            "listen": "test",
+            "script": { "exec": [
+              "const json = pm.response.json();",
+              "if (json.jwt) pm.collectionVariables.set('accessToken', json.jwt);",
+              "if (json.refreshToken) pm.collectionVariables.set('refreshToken', json.refreshToken);"
+            ] }
+          }],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"username\": \"{{username}}\",\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}" },
+            "url": "{{baseUrl}}/api/auth/local/register"
+          }
+        },
+        {
+          "name": "Login",
+          "event": [{
+            "listen": "test",
+            "script": { "exec": [
+              "const json = pm.response.json();",
+              "if (json.jwt) pm.collectionVariables.set('accessToken', json.jwt);",
+              "if (json.refreshToken) pm.collectionVariables.set('refreshToken', json.refreshToken);"
+            ] }
+          }],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"identifier\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}" },
+            "url": "{{baseUrl}}/api/auth/local"
+          }
+        },
+        {
+          "name": "Current user",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/users/me" }
+        },
+        {
+          "name": "Refresh tokens",
+          "event": [{
+            "listen": "test",
+            "script": { "exec": [
+              "const json = pm.response.json();",
+              "if (json.jwt) pm.collectionVariables.set('accessToken', json.jwt);",
+              "if (json.refreshToken) pm.collectionVariables.set('refreshToken', json.refreshToken);"
+            ] }
+          }],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}" },
+            "url": "{{baseUrl}}/api/auth/refresh"
+          }
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}" },
+            "url": "{{baseUrl}}/api/auth/logout"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Public data",
+      "item": [
+        {
+          "name": "List activity types",
+          "event": [{ "listen": "test", "script": { "exec": [
+            "const first = pm.response.json().data?.[0];",
+            "if (first) pm.collectionVariables.set('activityTypeId', first.documentId);"
+          ] } }],
+          "request": { "auth": { "type": "noauth" }, "method": "GET", "url": "{{baseUrl}}/api/activity-types?sort=name:asc" }
+        },
+        {
+          "name": "List tags",
+          "event": [{ "listen": "test", "script": { "exec": [
+            "const first = pm.response.json().data?.[0];",
+            "if (first) pm.collectionVariables.set('tagId', first.documentId);"
+          ] } }],
+          "request": { "auth": { "type": "noauth" }, "method": "GET", "url": "{{baseUrl}}/api/tags?sort=name:asc" }
+        },
+        {
+          "name": "Calculate route with GraphHopper",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"start\": [6.632273, 46.519654],\n  \"end\": [6.660000, 46.540000],\n  \"activity_type\": \"{{activityTypeId}}\"\n}" },
+            "url": "{{baseUrl}}/api/routing"
+          }
+        },
+        {
+          "name": "List accessible waypoints",
+          "request": { "auth": { "type": "noauth" }, "method": "GET", "url": "{{baseUrl}}/api/waypoints?filters[itinerary][documentId][$eq]={{itineraryId}}&sort=sequence_number:asc" }
+        },
+        {
+          "name": "List accessible comments",
+          "request": { "auth": { "type": "noauth" }, "method": "GET", "url": "{{baseUrl}}/api/comments?filters[itineraire][documentId][$eq]={{itineraryId}}&sort=createdAt:desc" }
+        }
+      ]
+    },
+    {
+      "name": "Itineraries (authenticated)",
+      "item": [
+        {
+          "name": "List my itineraries (compatibility route)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/itineraries?populate=*&sort=createdAt:desc" }
+        },
+        {
+          "name": "List only my itineraries",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/itineraries/mine?populate=*&sort=createdAt:desc" }
+        },
+        {
+          "name": "Get my itinerary",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/itineraries/{{itineraryId}}?populate=*" }
+        },
+        {
+          "name": "Create itinerary",
+          "event": [{ "listen": "test", "script": { "exec": [
+            "const data = pm.response.json().data;",
+            "if (data) pm.collectionVariables.set('itineraryId', data.documentId);"
+          ] } }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"data\": {\n    \"title\": \"Tour du lac\",\n    \"description\": \"Créé depuis Postman\",\n    \"activity_type\": \"{{activityTypeId}}\",\n    \"distance_km\": 12.5,\n    \"elevation_gain_m\": 320,\n    \"elevation_loss_m\": 320,\n    \"estimated_duration_min\": 180,\n    \"route_geometry\": {\n      \"type\": \"LineString\",\n      \"coordinates\": [[6.63, 46.51], [6.64, 46.52]]\n    },\n    \"is_public\": false\n  }\n}" },
+            "url": "{{baseUrl}}/api/itineraries"
+          }
+        },
+        {
+          "name": "Update my itinerary",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"data\": {\n    \"title\": \"Tour du lac modifié\",\n    \"is_public\": true\n  }\n}" },
+            "url": "{{baseUrl}}/api/itineraries/{{itineraryId}}"
+          }
+        },
+        {
+          "name": "Delete my itinerary",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/itineraries/{{itineraryId}}" }
+        }
+      ]
+    },
+    {
+      "name": "Waypoints (authenticated)",
+      "item": [
+        {
+          "name": "Create waypoint",
+          "event": [{ "listen": "test", "script": { "exec": [
+            "const data = pm.response.json().data;",
+            "if (data) pm.collectionVariables.set('waypointId', data.documentId);"
+          ] } }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"data\": {\n    \"itinerary\": \"{{itineraryId}}\",\n    \"sequence_number\": 0,\n    \"name\": \"Départ\",\n    \"latitude\": 46.51965351,\n    \"longitude\": 6.63227341,\n    \"elevation_m\": 420,\n    \"type\": \"start\"\n  }\n}" },
+            "url": "{{baseUrl}}/api/waypoints"
+          }
+        },
+        {
+          "name": "Update waypoint",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"data\": {\n    \"name\": \"Nouveau départ\"\n  }\n}" },
+            "url": "{{baseUrl}}/api/waypoints/{{waypointId}}"
+          }
+        },
+        {
+          "name": "Delete waypoint",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/waypoints/{{waypointId}}" }
+        }
+      ]
+    },
+    {
+      "name": "Comments (authenticated)",
+      "item": [
+        {
+          "name": "Create comment",
+          "event": [{ "listen": "test", "script": { "exec": [
+            "const data = pm.response.json().data;",
+            "if (data) pm.collectionVariables.set('commentId', data.documentId);"
+          ] } }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"data\": {\n    \"content\": \"Très bel itinéraire !\",\n    \"itineraire\": \"{{itineraryId}}\"\n  }\n}" },
+            "url": "{{baseUrl}}/api/comments"
+          }
+        },
+        {
+          "name": "Update my comment",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"data\": {\n    \"content\": \"Commentaire modifié\"\n  }\n}" },
+            "url": "{{baseUrl}}/api/comments/{{commentId}}"
+          }
+        },
+        {
+          "name": "Delete my comment",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/comments/{{commentId}}" }
+        }
+      ]
+    },
+    {
+      "name": "Favorites (authenticated)",
+      "item": [
+        {
+          "name": "List my favorites",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/favorites?populate=itinerary&sort=createdAt:desc" }
+        },
+        {
+          "name": "Add favorite",
+          "event": [{ "listen": "test", "script": { "exec": [
+            "const data = pm.response.json().data;",
+            "if (data) pm.collectionVariables.set('favoriteId', data.documentId);"
+          ] } }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"data\": {\n    \"itinerary\": \"{{itineraryId}}\"\n  }\n}" },
+            "url": "{{baseUrl}}/api/favorites"
+          }
+        },
+        {
+          "name": "Remove favorite",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/favorites/{{favoriteId}}" }
+        }
+      ]
+    },
+    {
+      "name": "Itinerary tags (authenticated)",
+      "item": [
+        {
+          "name": "Attach tag",
+          "event": [{ "listen": "test", "script": { "exec": [
+            "const data = pm.response.json().data;",
+            "if (data) pm.collectionVariables.set('itineraryTagId', data.documentId);"
+          ] } }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"data\": {\n    \"itinerary\": \"{{itineraryId}}\",\n    \"tag\": \"{{tagId}}\"\n  }\n}" },
+            "url": "{{baseUrl}}/api/itinerary-tags"
+          }
+        },
+        {
+          "name": "Detach tag",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/itinerary-tags/{{itineraryTagId}}" }
+        }
+      ]
+    }
+  ]
+}

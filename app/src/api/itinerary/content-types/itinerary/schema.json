@@ -1,0 +1,171 @@
+{
+  "kind": "collectionType",
+  "collectionName": "itineraries",
+  "info": {
+    "singularName": "itinerary",
+    "pluralName": "itineraries",
+    "displayName": "Itinéraire"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "activity_type": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::activity-type.activity-type",
+      "inversedBy": "itineraries"
+    },
+    "distance_km": {
+      "type": "decimal",
+      "min": 0
+    },
+    "elevation_gain_m": {
+      "type": "integer",
+      "min": 0
+    },
+    "elevation_loss_m": {
+      "type": "integer",
+      "min": 0
+    },
+    "estimated_duration_min": {
+      "type": "integer",
+      "min": 0
+    },
+    "route_geometry": {
+      "type": "json"
+    },
+    "difficulty": {
+      "type": "enumeration",
+      "enum": [
+        "facile",
+        "moyen",
+        "difficile"
+      ]
+    },
+    "hiking_grade": {
+      "type": "enumeration",
+      "enum": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ]
+    },
+    "technical_difficulty": {
+      "type": "enumeration",
+      "enum": [
+        "facile",
+        "moyen",
+        "difficile"
+      ]
+    },
+    "physical_difficulty": {
+      "type": "enumeration",
+      "enum": [
+        "facile",
+        "moyen",
+        "difficile"
+      ]
+    },
+    "has_dangerous_sections": {
+      "type": "boolean"
+    },
+    "warnings": {
+      "type": "json"
+    },
+    "dangerous_sections": {
+      "type": "json"
+    },
+    "path_segments": {
+      "type": "json"
+    },
+    "path_summary": {
+      "type": "json"
+    },
+    "analysis_metadata": {
+      "type": "json"
+    },
+    "is_public": {
+      "type": "boolean",
+      "default": false
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "required": true,
+      "inversedBy": "itineraries"
+    },
+    "waypoints": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::waypoint.waypoint",
+      "mappedBy": "itinerary"
+    },
+    "favorites": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::favorite.favorite",
+      "mappedBy": "itinerary"
+    },
+    "itinerary_tags": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::itinerary-tag.itinerary-tag",
+      "mappedBy": "itinerary"
+    },
+    "comments": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::comment.comment",
+      "mappedBy": "itineraire"
+    },
+    "start_lng": {
+      "type": "decimal",
+      "min": -180,
+      "max": 180,
+      "column": {
+        "type": "decimal",
+        "args": [
+          11,
+          8
+        ]
+      }
+    },
+    "start_lat": {
+      "type": "decimal",
+      "min": -90,
+      "max": 90,
+      "column": {
+        "type": "decimal",
+        "args": [
+          10,
+          8
+        ]
+      }
+    },
+    "bbox": {
+      "type": "json"
+    },
+    "route_preview": {
+      "type": "json"
+    },
+    "demo_key": {
+      "type": "string",
+      "unique": true,
+      "private": true
+    }
+  }
+}

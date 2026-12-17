@@ -1,0 +1,76 @@
+{
+  "kind": "collectionType",
+  "collectionName": "waypoints",
+  "info": {
+    "singularName": "waypoint",
+    "pluralName": "waypoints",
+    "displayName": "Waypoint"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "itinerary": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::itinerary.itinerary",
+      "required": true,
+      "inversedBy": "waypoints"
+    },
+    "sequence_number": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 255,
+      "column": {
+        "type": "string",
+        "args": [
+          255
+        ]
+      }
+    },
+    "latitude": {
+      "type": "decimal",
+      "column": {
+        "type": "decimal",
+        "args": [
+          10,
+          8
+        ]
+      },
+      "required": true,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "decimal",
+      "column": {
+        "type": "decimal",
+        "args": [
+          11,
+          8
+        ]
+      },
+      "required": true,
+      "min": -180,
+      "max": 180
+    },
+    "elevation_m": {
+      "type": "integer"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "start",
+        "via",
+        "end",
+        "poi"
+      ],
+      "required": true
+    }
+  }
+}

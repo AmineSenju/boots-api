@@ -1,0 +1,1852 @@
+{
+  "data": {
+    "route_geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          6.632256,
+          46.519657,
+          498.32
+        ],
+        [
+          6.632186,
+          46.51969,
+          498.11
+        ],
+        [
+          6.632082,
+          46.519759,
+          497.85
+        ],
+        [
+          6.632139,
+          46.519791,
+          498.03
+        ],
+        [
+          6.632216,
+          46.519812,
+          498.24
+        ],
+        [
+          6.632355,
+          46.519792,
+          498.61
+        ],
+        [
+          6.632453,
+          46.519772,
+          498.87
+        ],
+        [
+          6.632508,
+          46.519782,
+          499.03
+        ],
+        [
+          6.632789,
+          46.519867,
+          500.28
+        ],
+        [
+          6.63286,
+          46.519833,
+          500.55
+        ],
+        [
+          6.632895,
+          46.519816,
+          500.69
+        ],
+        [
+          6.633609,
+          46.520005,
+          503.95
+        ],
+        [
+          6.633851,
+          46.520069,
+          504.21
+        ],
+        [
+          6.633909,
+          46.520085,
+          504.25
+        ],
+        [
+          6.634451,
+          46.520113,
+          506.73
+        ],
+        [
+          6.634709,
+          46.520096,
+          508.72
+        ],
+        [
+          6.63499,
+          46.520049,
+          511.28
+        ],
+        [
+          6.635194,
+          46.520022,
+          512.86
+        ],
+        [
+          6.635334,
+          46.520003,
+          513.96
+        ],
+        [
+          6.635815,
+          46.520015,
+          516.64
+        ],
+        [
+          6.636002,
+          46.520025,
+          517.43
+        ],
+        [
+          6.636231,
+          46.519991,
+          518.87
+        ],
+        [
+          6.636569,
+          46.519839,
+          519.61
+        ],
+        [
+          6.636569,
+          46.519839,
+          519.61
+        ],
+        [
+          6.636657,
+          46.519794,
+          519.72
+        ],
+        [
+          6.636825,
+          46.520066,
+          521.44
+        ],
+        [
+          6.636865,
+          46.520058,
+          521.76
+        ],
+        [
+          6.636865,
+          46.520058,
+          521.76
+        ],
+        [
+          6.636911,
+          46.520047,
+          522.15
+        ],
+        [
+          6.636975,
+          46.520031,
+          522.67
+        ],
+        [
+          6.636975,
+          46.520031,
+          522.67
+        ],
+        [
+          6.636985,
+          46.520028,
+          522.74
+        ],
+        [
+          6.637001,
+          46.520024,
+          522.87
+        ],
+        [
+          6.637082,
+          46.520041,
+          523.29
+        ],
+        [
+          6.637082,
+          46.520041,
+          523.29
+        ],
+        [
+          6.637682,
+          46.5202,
+          525.77
+        ],
+        [
+          6.63777,
+          46.520227,
+          525.71
+        ],
+        [
+          6.637796,
+          46.520213,
+          525.65
+        ],
+        [
+          6.637846,
+          46.520245,
+          525.66
+        ],
+        [
+          6.637846,
+          46.520245,
+          525.66
+        ],
+        [
+          6.637856,
+          46.520252,
+          525.66
+        ],
+        [
+          6.637888,
+          46.520243,
+          525.61
+        ],
+        [
+          6.637901,
+          46.520246,
+          525.61
+        ],
+        [
+          6.637913,
+          46.52024,
+          525.58
+        ],
+        [
+          6.637913,
+          46.52024,
+          525.58
+        ],
+        [
+          6.637968,
+          46.520214,
+          525.45
+        ],
+        [
+          6.638289,
+          46.520506,
+          526.41
+        ],
+        [
+          6.638417,
+          46.520594,
+          526.83
+        ],
+        [
+          6.638843,
+          46.520846,
+          528.59
+        ],
+        [
+          6.639098,
+          46.520961,
+          528.87
+        ],
+        [
+          6.639566,
+          46.521209,
+          532.21
+        ],
+        [
+          6.63986,
+          46.521273,
+          534.96
+        ],
+        [
+          6.640268,
+          46.521334,
+          537.89
+        ],
+        [
+          6.640342,
+          46.521376,
+          538.55
+        ],
+        [
+          6.640384,
+          46.521348,
+          538.55
+        ],
+        [
+          6.640384,
+          46.521348,
+          538.55
+        ],
+        [
+          6.640434,
+          46.521325,
+          538.62
+        ],
+        [
+          6.640466,
+          46.52131,
+          538.67
+        ],
+        [
+          6.640659,
+          46.521264,
+          539.26
+        ],
+        [
+          6.640915,
+          46.521204,
+          539.87
+        ],
+        [
+          6.641084,
+          46.521182,
+          540.09
+        ],
+        [
+          6.641481,
+          46.521127,
+          540.26
+        ],
+        [
+          6.641655,
+          46.521103,
+          540.19
+        ],
+        [
+          6.641868,
+          46.521055,
+          539.89
+        ],
+        [
+          6.642129,
+          46.521036,
+          540.12
+        ],
+        [
+          6.643472,
+          46.520968,
+          545.13
+        ],
+        [
+          6.643494,
+          46.520947,
+          545.05
+        ],
+        [
+          6.643506,
+          46.520947,
+          545.15
+        ],
+        [
+          6.643566,
+          46.520946,
+          545.66
+        ],
+        [
+          6.643613,
+          46.520945,
+          546.07
+        ],
+        [
+          6.643641,
+          46.520944,
+          546.3
+        ],
+        [
+          6.643634,
+          46.520956,
+          546.39
+        ],
+        [
+          6.643652,
+          46.520966,
+          546.66
+        ],
+        [
+          6.643656,
+          46.521022,
+          547.37
+        ],
+        [
+          6.64366,
+          46.521087,
+          548.19
+        ],
+        [
+          6.643732,
+          46.521086,
+          548.74
+        ],
+        [
+          6.643777,
+          46.521085,
+          549.08
+        ],
+        [
+          6.644065,
+          46.521091,
+          551.37
+        ],
+        [
+          6.644163,
+          46.521102,
+          552.22
+        ],
+        [
+          6.644346,
+          46.521122,
+          553.85
+        ],
+        [
+          6.645154,
+          46.521264,
+          560.83
+        ],
+        [
+          6.645198,
+          46.521273,
+          561.1
+        ],
+        [
+          6.64528,
+          46.521294,
+          561.63
+        ],
+        [
+          6.645342,
+          46.52131,
+          562.01
+        ],
+        [
+          6.645884,
+          46.521474,
+          565.17
+        ],
+        [
+          6.645902,
+          46.521481,
+          565.23
+        ],
+        [
+          6.645975,
+          46.521545,
+          565.63
+        ],
+        [
+          6.646275,
+          46.521651,
+          566.48
+        ],
+        [
+          6.646279,
+          46.521739,
+          566.82
+        ],
+        [
+          6.646345,
+          46.5218,
+          567.08
+        ],
+        [
+          6.646368,
+          46.521811,
+          567.13
+        ],
+        [
+          6.646392,
+          46.521849,
+          567.25
+        ],
+        [
+          6.646411,
+          46.521877,
+          567.33
+        ],
+        [
+          6.646416,
+          46.521885,
+          567.35
+        ],
+        [
+          6.646433,
+          46.521881,
+          567.34
+        ],
+        [
+          6.646441,
+          46.521898,
+          567.38
+        ],
+        [
+          6.646785,
+          46.522625,
+          568.41
+        ],
+        [
+          6.647211,
+          46.523515,
+          570.13
+        ],
+        [
+          6.647237,
+          46.523567,
+          570.19
+        ],
+        [
+          6.647258,
+          46.523607,
+          570.24
+        ],
+        [
+          6.647281,
+          46.523656,
+          570.3
+        ],
+        [
+          6.647543,
+          46.524204,
+          571.22
+        ],
+        [
+          6.647587,
+          46.524297,
+          571.7
+        ],
+        [
+          6.647599,
+          46.524325,
+          571.83
+        ],
+        [
+          6.64762,
+          46.524373,
+          572.06
+        ],
+        [
+          6.647769,
+          46.524679,
+          573.38
+        ],
+        [
+          6.647895,
+          46.52493,
+          574.27
+        ],
+        [
+          6.648125,
+          46.525412,
+          575.49
+        ],
+        [
+          6.648209,
+          46.525597,
+          575.8
+        ],
+        [
+          6.648295,
+          46.5258,
+          576.06
+        ],
+        [
+          6.648335,
+          46.525926,
+          576.66
+        ],
+        [
+          6.648342,
+          46.525925,
+          576.63
+        ],
+        [
+          6.648416,
+          46.525919,
+          576.32
+        ],
+        [
+          6.648477,
+          46.525912,
+          576.05
+        ],
+        [
+          6.648498,
+          46.52591,
+          575.96
+        ],
+        [
+          6.648533,
+          46.526078,
+          577.05
+        ],
+        [
+          6.648539,
+          46.526181,
+          577.77
+        ],
+        [
+          6.648546,
+          46.526312,
+          578.68
+        ],
+        [
+          6.648573,
+          46.526318,
+          578.63
+        ],
+        [
+          6.648617,
+          46.526344,
+          578.66
+        ],
+        [
+          6.64908,
+          46.526686,
+          579.4
+        ],
+        [
+          6.649109,
+          46.52674,
+          579.54
+        ],
+        [
+          6.649116,
+          46.526753,
+          579.58
+        ],
+        [
+          6.649135,
+          46.526767,
+          579.58
+        ],
+        [
+          6.649249,
+          46.526871,
+          579.68
+        ],
+        [
+          6.64941,
+          46.527039,
+          579.91
+        ],
+        [
+          6.649292,
+          46.527096,
+          580.61
+        ],
+        [
+          6.649195,
+          46.527157,
+          581.25
+        ],
+        [
+          6.649133,
+          46.52724,
+          581.79
+        ],
+        [
+          6.649132,
+          46.527265,
+          581.91
+        ],
+        [
+          6.649405,
+          46.527505,
+          582.14
+        ],
+        [
+          6.649529,
+          46.527664,
+          581.53
+        ],
+        [
+          6.64955,
+          46.527714,
+          581.39
+        ],
+        [
+          6.649427,
+          46.527835,
+          581.81
+        ],
+        [
+          6.649427,
+          46.528034,
+          581.67
+        ],
+        [
+          6.649603,
+          46.528028,
+          580.77
+        ],
+        [
+          6.649609,
+          46.528055,
+          580.7
+        ],
+        [
+          6.649609,
+          46.528055,
+          580.7
+        ],
+        [
+          6.649615,
+          46.528079,
+          580.64
+        ],
+        [
+          6.649621,
+          46.528105,
+          580.57
+        ],
+        [
+          6.649621,
+          46.528105,
+          580.57
+        ],
+        [
+          6.649627,
+          46.528132,
+          580.5
+        ],
+        [
+          6.649896,
+          46.52809,
+          579.14
+        ],
+        [
+          6.649905,
+          46.528107,
+          579.05
+        ],
+        [
+          6.649905,
+          46.528107,
+          579.05
+        ],
+        [
+          6.649889,
+          46.528148,
+          579.05
+        ],
+        [
+          6.64981,
+          46.528199,
+          579.39
+        ],
+        [
+          6.649803,
+          46.528215,
+          579.4
+        ],
+        [
+          6.649755,
+          46.528324,
+          579.49
+        ],
+        [
+          6.649814,
+          46.528543,
+          580.99
+        ],
+        [
+          6.649893,
+          46.528641,
+          581.84
+        ],
+        [
+          6.649979,
+          46.528702,
+          582.52
+        ],
+        [
+          6.650043,
+          46.528811,
+          583.36
+        ],
+        [
+          6.649933,
+          46.52883,
+          583.43
+        ],
+        [
+          6.649898,
+          46.528798,
+          583.15
+        ],
+        [
+          6.649836,
+          46.528778,
+          583.05
+        ],
+        [
+          6.64977,
+          46.528815,
+          583.47
+        ],
+        [
+          6.649727,
+          46.528855,
+          583.83
+        ],
+        [
+          6.649741,
+          46.529007,
+          585.07
+        ],
+        [
+          6.64976,
+          46.529033,
+          585.31
+        ],
+        [
+          6.649778,
+          46.529207,
+          586.69
+        ],
+        [
+          6.649749,
+          46.529311,
+          587.21
+        ],
+        [
+          6.649589,
+          46.52931,
+          586.79
+        ],
+        [
+          6.649583,
+          46.529398,
+          587.25
+        ],
+        [
+          6.64961,
+          46.52959,
+          588.37
+        ],
+        [
+          6.6497,
+          46.529782,
+          589.71
+        ],
+        [
+          6.649885,
+          46.52991,
+          591.06
+        ],
+        [
+          6.649946,
+          46.530015,
+          591.66
+        ]
+      ]
+    },
+    "distance_km": 2.355025,
+    "estimated_duration_min": 36,
+    "elevation_gain_m": 100,
+    "elevation_loss_m": 6,
+    "difficulty": "facile",
+    "hiking_grade": "T1",
+    "technical_difficulty": "facile",
+    "physical_difficulty": "facile",
+    "has_dangerous_sections": false,
+    "warnings": [
+      {
+        "code": "incomplete_hiking_data",
+        "severity": "info",
+        "section_ids": [],
+        "message": "La cotation de certains passages est inconnue ; des difficultés peuvent ne pas être signalées."
+      }
+    ],
+    "dangerous_sections": [],
+    "path_segments": [
+      {
+        "id": "segment-1",
+        "from_index": 0,
+        "to_index": 1,
+        "start_distance_km": 0,
+        "end_distance_km": 0.006527,
+        "statistics": {
+          "distance_km": 0.006527,
+          "estimated_duration_min": 0.08,
+          "elevation_gain_m": 0,
+          "elevation_loss_m": 0.2,
+          "min_elevation_m": 498.1,
+          "max_elevation_m": 498.3
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "primary",
+        "road_class_label": "Route principale",
+        "smoothness": "good",
+        "smoothness_label": "Bon",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-2",
+        "from_index": 1,
+        "to_index": 2,
+        "start_distance_km": 0.006527,
+        "end_distance_km": 0.017555,
+        "statistics": {
+          "distance_km": 0.011028,
+          "estimated_duration_min": 0.13,
+          "elevation_gain_m": 0,
+          "elevation_loss_m": 0.3,
+          "min_elevation_m": 497.9,
+          "max_elevation_m": 498.1
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "primary",
+        "road_class_label": "Route principale",
+        "smoothness": "excellent",
+        "smoothness_label": "Excellent",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-3",
+        "from_index": 2,
+        "to_index": 3,
+        "start_distance_km": 0.017555,
+        "end_distance_km": 0.023165,
+        "statistics": {
+          "distance_km": 0.00561,
+          "estimated_duration_min": 0.07,
+          "elevation_gain_m": 0.2,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 497.9,
+          "max_elevation_m": 498
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-4",
+        "from_index": 3,
+        "to_index": 6,
+        "start_distance_km": 0.023165,
+        "end_distance_km": 0.048213,
+        "statistics": {
+          "distance_km": 0.025048,
+          "estimated_duration_min": 0.3,
+          "elevation_gain_m": 0.8,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 498,
+          "max_elevation_m": 498.9
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "paving_stones",
+        "surface_label": "Pavés",
+        "road_class": "pedestrian",
+        "road_class_label": "Voie piétonne",
+        "smoothness": "good",
+        "smoothness_label": "Bon",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-5",
+        "from_index": 6,
+        "to_index": 8,
+        "start_distance_km": 0.048213,
+        "end_distance_km": 0.076125,
+        "statistics": {
+          "distance_km": 0.027912,
+          "estimated_duration_min": 0.38,
+          "elevation_gain_m": 1.4,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 498.9,
+          "max_elevation_m": 500.3
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "cobblestone",
+        "surface_label": "Pavés irréguliers",
+        "road_class": "pedestrian",
+        "road_class_label": "Voie piétonne",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-6",
+        "from_index": 8,
+        "to_index": 12,
+        "start_distance_km": 0.076125,
+        "end_distance_km": 0.164401,
+        "statistics": {
+          "distance_km": 0.088276,
+          "estimated_duration_min": 1.18,
+          "elevation_gain_m": 3.9,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 500.3,
+          "max_elevation_m": 504.2
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "cobblestone",
+        "surface_label": "Pavés irréguliers",
+        "road_class": "pedestrian",
+        "road_class_label": "Voie piétonne",
+        "smoothness": "good",
+        "smoothness_label": "Bon",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-7",
+        "from_index": 12,
+        "to_index": 13,
+        "start_distance_km": 0.164401,
+        "end_distance_km": 0.169214,
+        "statistics": {
+          "distance_km": 0.004813,
+          "estimated_duration_min": 0.06,
+          "elevation_gain_m": 0,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 504.2,
+          "max_elevation_m": 504.3
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "cobblestone",
+        "surface_label": "Pavés irréguliers",
+        "road_class": "pedestrian",
+        "road_class_label": "Voie piétonne",
+        "smoothness": "intermediate",
+        "smoothness_label": "Moyen",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-8",
+        "from_index": 13,
+        "to_index": 24,
+        "start_distance_km": 0.169214,
+        "end_distance_km": 0.388631,
+        "statistics": {
+          "distance_km": 0.219417,
+          "estimated_duration_min": 4.38,
+          "elevation_gain_m": 15.5,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 504.3,
+          "max_elevation_m": 519.7
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "cobblestone",
+        "surface_label": "Pavés irréguliers",
+        "road_class": "pedestrian",
+        "road_class_label": "Voie piétonne",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-9",
+        "from_index": 24,
+        "to_index": 26,
+        "start_distance_km": 0.388631,
+        "end_distance_km": 0.424782,
+        "statistics": {
+          "distance_km": 0.036151,
+          "estimated_duration_min": 0.5,
+          "elevation_gain_m": 2,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 519.7,
+          "max_elevation_m": 521.8
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-10",
+        "from_index": 26,
+        "to_index": 30,
+        "start_distance_km": 0.424782,
+        "end_distance_km": 0.433826,
+        "statistics": {
+          "distance_km": 0.009044,
+          "estimated_duration_min": 0.11,
+          "elevation_gain_m": 0.9,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 521.8,
+          "max_elevation_m": 522.7
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": "excellent",
+        "smoothness_label": "Excellent",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-11",
+        "from_index": 30,
+        "to_index": 32,
+        "start_distance_km": 0.433826,
+        "end_distance_km": 0.435943,
+        "statistics": {
+          "distance_km": 0.002117,
+          "estimated_duration_min": 0.03,
+          "elevation_gain_m": 0.2,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 522.7,
+          "max_elevation_m": 522.9
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "cobblestone",
+        "surface_label": "Pavés irréguliers",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": "intermediate",
+        "smoothness_label": "Moyen",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-12",
+        "from_index": 32,
+        "to_index": 36,
+        "start_distance_km": 0.435943,
+        "end_distance_km": 0.499059,
+        "statistics": {
+          "distance_km": 0.063116,
+          "estimated_duration_min": 0.86,
+          "elevation_gain_m": 2.9,
+          "elevation_loss_m": 0.1,
+          "min_elevation_m": 522.9,
+          "max_elevation_m": 525.8
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "cobblestone",
+        "surface_label": "Pavés irréguliers",
+        "road_class": "pedestrian",
+        "road_class_label": "Voie piétonne",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-13",
+        "from_index": 36,
+        "to_index": 37,
+        "start_distance_km": 0.499059,
+        "end_distance_km": 0.50156,
+        "statistics": {
+          "distance_km": 0.002501,
+          "estimated_duration_min": 0.03,
+          "elevation_gain_m": 0,
+          "elevation_loss_m": 0.1,
+          "min_elevation_m": 525.6,
+          "max_elevation_m": 525.7
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "secondary",
+        "road_class_label": "Route secondaire",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-14",
+        "from_index": 37,
+        "to_index": 40,
+        "start_distance_km": 0.50156,
+        "end_distance_km": 0.507833,
+        "statistics": {
+          "distance_km": 0.006273,
+          "estimated_duration_min": 0.08,
+          "elevation_gain_m": 0,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 525.6,
+          "max_elevation_m": 525.7
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-15",
+        "from_index": 40,
+        "to_index": 42,
+        "start_distance_km": 0.507833,
+        "end_distance_km": 0.511569,
+        "statistics": {
+          "distance_km": 0.003736,
+          "estimated_duration_min": 0.04,
+          "elevation_gain_m": 0,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 525.6,
+          "max_elevation_m": 525.7
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": "excellent",
+        "smoothness_label": "Excellent",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-16",
+        "from_index": 42,
+        "to_index": 45,
+        "start_distance_km": 0.511569,
+        "end_distance_km": 0.517804,
+        "statistics": {
+          "distance_km": 0.006235,
+          "estimated_duration_min": 0.07,
+          "elevation_gain_m": 0,
+          "elevation_loss_m": 0.2,
+          "min_elevation_m": 525.5,
+          "max_elevation_m": 525.6
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-17",
+        "from_index": 45,
+        "to_index": 50,
+        "start_distance_km": 0.517804,
+        "end_distance_km": 0.684111,
+        "statistics": {
+          "distance_km": 0.166307,
+          "estimated_duration_min": 2.54,
+          "elevation_gain_m": 6.8,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 525.5,
+          "max_elevation_m": 532.2
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "cobblestone",
+        "surface_label": "Pavés irréguliers",
+        "road_class": "residential",
+        "road_class_label": "Rue résidentielle",
+        "smoothness": "intermediate",
+        "smoothness_label": "Moyen",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-18",
+        "from_index": 50,
+        "to_index": 53,
+        "start_distance_km": 0.684111,
+        "end_distance_km": 0.747312,
+        "statistics": {
+          "distance_km": 0.063201,
+          "estimated_duration_min": 1.52,
+          "elevation_gain_m": 6.3,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 532.2,
+          "max_elevation_m": 538.5
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "cobblestone",
+        "surface_label": "Pavés irréguliers",
+        "road_class": "pedestrian",
+        "road_class_label": "Voie piétonne",
+        "smoothness": "intermediate",
+        "smoothness_label": "Moyen",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-19",
+        "from_index": 53,
+        "to_index": 117,
+        "start_distance_km": 0.747312,
+        "end_distance_km": 1.800461,
+        "statistics": {
+          "distance_km": 1.053149,
+          "estimated_duration_min": 15.01,
+          "elevation_gain_m": 41.3,
+          "elevation_loss_m": 1.2,
+          "min_elevation_m": 538.5,
+          "max_elevation_m": 578.7
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": "excellent",
+        "smoothness_label": "Excellent",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-20",
+        "from_index": 117,
+        "to_index": 125,
+        "start_distance_km": 1.800461,
+        "end_distance_km": 1.90593,
+        "statistics": {
+          "distance_km": 0.105469,
+          "estimated_duration_min": 1.27,
+          "elevation_gain_m": 1.3,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 578.6,
+          "max_elevation_m": 579.9
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "residential",
+        "road_class_label": "Rue résidentielle",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-21",
+        "from_index": 125,
+        "to_index": 134,
+        "start_distance_km": 1.90593,
+        "end_distance_km": 2.038535,
+        "statistics": {
+          "distance_km": 0.132605,
+          "estimated_duration_min": 1.59,
+          "elevation_gain_m": 2.6,
+          "elevation_loss_m": 0.9,
+          "min_elevation_m": 579.9,
+          "max_elevation_m": 582.1
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "grass",
+        "surface_label": "Herbe",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-22",
+        "from_index": 134,
+        "to_index": 142,
+        "start_distance_km": 2.038535,
+        "end_distance_km": 2.084864,
+        "statistics": {
+          "distance_km": 0.046329,
+          "estimated_duration_min": 0.54,
+          "elevation_gain_m": 0,
+          "elevation_loss_m": 2.5,
+          "min_elevation_m": 579.1,
+          "max_elevation_m": 581.7
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "asphalt",
+        "surface_label": "Asphalte",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": "excellent",
+        "smoothness_label": "Excellent",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-23",
+        "from_index": 142,
+        "to_index": 149,
+        "start_distance_km": 2.084864,
+        "end_distance_km": 2.13928,
+        "statistics": {
+          "distance_km": 0.054416,
+          "estimated_duration_min": 0.92,
+          "elevation_gain_m": 1.9,
+          "elevation_loss_m": 0.1,
+          "min_elevation_m": 579,
+          "max_elevation_m": 581
+        },
+        "hiking_grade": "T1",
+        "technical_difficulty": "facile",
+        "severity": null,
+        "terrain": "hiking",
+        "terrain_label": "Randonnée",
+        "surface": "fine_gravel",
+        "surface_label": "Gravier fin",
+        "road_class": "footway",
+        "road_class_label": "Chemin piéton",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-24",
+        "from_index": 149,
+        "to_index": 152,
+        "start_distance_km": 2.13928,
+        "end_distance_km": 2.174347,
+        "statistics": {
+          "distance_km": 0.035067,
+          "estimated_duration_min": 0.84,
+          "elevation_gain_m": 2.4,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 581,
+          "max_elevation_m": 583.4
+        },
+        "hiking_grade": "T1",
+        "technical_difficulty": "facile",
+        "severity": null,
+        "terrain": "hiking",
+        "terrain_label": "Randonnée",
+        "surface": "wood",
+        "surface_label": "Bois",
+        "road_class": "path",
+        "road_class_label": "Sentier",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "bridge",
+        "road_environment_label": "Pont"
+      },
+      {
+        "id": "segment-25",
+        "from_index": 152,
+        "to_index": 153,
+        "start_distance_km": 2.174347,
+        "end_distance_km": 2.183036,
+        "statistics": {
+          "distance_km": 0.008689,
+          "estimated_duration_min": 0.13,
+          "elevation_gain_m": 0.1,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 583.4,
+          "max_elevation_m": 583.4
+        },
+        "hiking_grade": "T1",
+        "technical_difficulty": "facile",
+        "severity": null,
+        "terrain": "hiking",
+        "terrain_label": "Randonnée",
+        "surface": "fine_gravel",
+        "surface_label": "Gravier fin",
+        "road_class": "path",
+        "road_class_label": "Sentier",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-26",
+        "from_index": 153,
+        "to_index": 156,
+        "start_distance_km": 2.183036,
+        "end_distance_km": 2.199324,
+        "statistics": {
+          "distance_km": 0.016288,
+          "estimated_duration_min": 0.33,
+          "elevation_gain_m": 0.4,
+          "elevation_loss_m": 0.4,
+          "min_elevation_m": 583,
+          "max_elevation_m": 583.5
+        },
+        "hiking_grade": null,
+        "technical_difficulty": null,
+        "severity": null,
+        "terrain": null,
+        "terrain_label": "Non renseigné",
+        "surface": "fine_gravel",
+        "surface_label": "Gravier fin",
+        "road_class": "steps",
+        "road_class_label": "Escaliers",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-27",
+        "from_index": 156,
+        "to_index": 161,
+        "start_distance_km": 2.199324,
+        "end_distance_km": 2.256277,
+        "statistics": {
+          "distance_km": 0.056953,
+          "estimated_duration_min": 1.37,
+          "elevation_gain_m": 3.7,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 583.5,
+          "max_elevation_m": 587.2
+        },
+        "hiking_grade": "T1",
+        "technical_difficulty": "facile",
+        "severity": null,
+        "terrain": "hiking",
+        "terrain_label": "Randonnée",
+        "surface": "fine_gravel",
+        "surface_label": "Gravier fin",
+        "road_class": "path",
+        "road_class_label": "Sentier",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      },
+      {
+        "id": "segment-28",
+        "from_index": 161,
+        "to_index": 162,
+        "start_distance_km": 2.256277,
+        "end_distance_km": 2.268548,
+        "statistics": {
+          "distance_km": 0.012271,
+          "estimated_duration_min": 0.18,
+          "elevation_gain_m": 0,
+          "elevation_loss_m": 0.4,
+          "min_elevation_m": 586.8,
+          "max_elevation_m": 587.2
+        },
+        "hiking_grade": "T1",
+        "technical_difficulty": "facile",
+        "severity": null,
+        "terrain": "hiking",
+        "terrain_label": "Randonnée",
+        "surface": "wood",
+        "surface_label": "Bois",
+        "road_class": "path",
+        "road_class_label": "Sentier",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "bridge",
+        "road_environment_label": "Pont"
+      },
+      {
+        "id": "segment-29",
+        "from_index": 162,
+        "to_index": 167,
+        "start_distance_km": 2.268548,
+        "end_distance_km": 2.355025,
+        "statistics": {
+          "distance_km": 0.086477,
+          "estimated_duration_min": 1.53,
+          "elevation_gain_m": 4.9,
+          "elevation_loss_m": 0,
+          "min_elevation_m": 586.8,
+          "max_elevation_m": 591.7
+        },
+        "hiking_grade": "T1",
+        "technical_difficulty": "facile",
+        "severity": null,
+        "terrain": "hiking",
+        "terrain_label": "Randonnée",
+        "surface": "fine_gravel",
+        "surface_label": "Gravier fin",
+        "road_class": "path",
+        "road_class_label": "Sentier",
+        "smoothness": null,
+        "smoothness_label": "Non renseigné",
+        "track_type": null,
+        "track_type_label": "Non renseigné",
+        "road_environment": "road",
+        "road_environment_label": "Voie terrestre"
+      }
+    ],
+    "path_summary": {
+      "surfaces": [
+        {
+          "value": "asphalt",
+          "label": "Asphalte",
+          "distance_km": 1.292052,
+          "percent": 54.86
+        },
+        {
+          "value": "cobblestone",
+          "label": "Pavés irréguliers",
+          "distance_km": 0.635159,
+          "percent": 26.97
+        },
+        {
+          "value": "fine_gravel",
+          "label": "Gravier fin",
+          "distance_km": 0.222823,
+          "percent": 9.46
+        },
+        {
+          "value": "grass",
+          "label": "Herbe",
+          "distance_km": 0.132605,
+          "percent": 5.63
+        },
+        {
+          "value": "wood",
+          "label": "Bois",
+          "distance_km": 0.047338,
+          "percent": 2.01
+        },
+        {
+          "value": "paving_stones",
+          "label": "Pavés",
+          "distance_km": 0.025048,
+          "percent": 1.06
+        }
+      ],
+      "way_types": [
+        {
+          "value": "footway",
+          "label": "Chemin piéton",
+          "distance_km": 1.355665,
+          "percent": 57.56
+        },
+        {
+          "value": "pedestrian",
+          "label": "Voie piétonne",
+          "distance_km": 0.491783,
+          "percent": 20.88
+        },
+        {
+          "value": "residential",
+          "label": "Rue résidentielle",
+          "distance_km": 0.271776,
+          "percent": 11.54
+        },
+        {
+          "value": "path",
+          "label": "Sentier",
+          "distance_km": 0.199457,
+          "percent": 8.47
+        },
+        {
+          "value": "primary",
+          "label": "Route principale",
+          "distance_km": 0.017555,
+          "percent": 0.75
+        },
+        {
+          "value": "steps",
+          "label": "Escaliers",
+          "distance_km": 0.016288,
+          "percent": 0.69
+        },
+        {
+          "value": "secondary",
+          "label": "Route secondaire",
+          "distance_km": 0.002501,
+          "percent": 0.11
+        }
+      ],
+      "terrains": [
+        {
+          "value": null,
+          "label": "Non renseigné",
+          "distance_km": 2.101152,
+          "percent": 89.22
+        },
+        {
+          "value": "hiking",
+          "label": "Randonnée",
+          "distance_km": 0.253873,
+          "percent": 10.78
+        }
+      ],
+      "dangerous_section_count": 0,
+      "dangerous_distance_km": 0,
+      "dangerous_duration_min": 0,
+      "dangerous_elevation_gain_m": 0,
+      "dangerous_elevation_loss_m": 0,
+      "dangerous_percent": 0,
+      "hiking_grade_coverage_percent": 10.78
+    },
+    "analysis_metadata": {
+      "version": "boots_hiking_v2",
+      "source": "OpenStreetMap / GraphHopper",
+      "distance_method": "graphhopper_path_details",
+      "duration_method": "graphhopper_path_details",
+      "section_elevation_method": "geometry_altitude_differences",
+      "safety_scope": "known_sac_tags_only"
+    }
+  }
+}

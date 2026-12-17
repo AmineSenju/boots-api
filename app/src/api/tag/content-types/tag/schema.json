@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tags",
+  "info": {
+    "singularName": "tag",
+    "pluralName": "tags",
+    "displayName": "Tag"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "maxLength": 100,
+      "column": {
+        "type": "string",
+        "args": [
+          100
+        ]
+      },
+      "required": true,
+      "unique": true
+    },
+    "itinerary_tags": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::itinerary-tag.itinerary-tag",
+      "mappedBy": "tag"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+graphhopper:
+  datareader.file: /data/switzerland.osm.pbf
+  # A new cache preserves the previous working graph during the rebuild.
+  graph.location: /data/graph-cache-terrestrial-v2
+  graph.dataaccess.default_type: MMAP
+  graph.elevation.provider: srtm
+  graph.elevation.cache_dir: /data/elevation
+  graph.elevation.interpolate: bilinear
+  custom_models.directory: /opt/graphhopper/custom_models
+  profiles:
+    - name: terrestrial
+      custom_model_files: [terrestrial.json, foot_elevation.json]
+  profiles_ch:
+    - profile: terrestrial
+  profiles_lm: []
+  graph.encoded_values: foot_access,foot_priority,foot_network,foot_average_speed,foot_road_access,hike_rating,average_slope,road_environment,road_class,surface,smoothness,track_type
+  # Keep all highway categories; each sport's access rules still apply.
+  import.osm.ignored_highways: ""
+  # Preserve small isolated trail networks instead of dropping them at import.
+  prepare.min_network_size: 0
+  prepare.subnetworks.threads: 1
+  prepare.ch.threads: 1
+  routing.timeout_ms: 9000
+  routing.snap_preventions_default: tunnel,bridge,ferry
+  datareader.preferred_language: fr
+server:
+  application_connectors:
+    - type: http
+      port: 8989
+      bind_host: 0.0.0.0
+  admin_connectors:
+    - type: http
+      port: 8990
+      bind_host: 127.0.0.1
+  request_log:
+    appenders: []
+logging:
+  level: INFO
+  appenders:
+    - type: console
